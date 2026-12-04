@@ -1,0 +1,182 @@
+CPN Tools state space report for:
+ATC_v1_original.cpn
+Report generated: Sat Dec 31 03:09:04 2022
+
+
+ Statistics
+------------------------------------------------------------------------
+
+  State Space
+     Nodes:  2235
+     Arcs:   7571
+     Secs:   1
+     Status: Full
+
+  Scc Graph
+     Nodes:  2235
+     Arcs:   7571
+     Secs:   0
+
+
+ Boundedness Properties
+------------------------------------------------------------------------
+
+  Best Integer Bounds
+                             Upper      Lower
+     ATC_Controller'a1 1     1          0
+     ATC_Metaverse'create 1  6          0
+     ATC_Metaverse'initiate 1
+                             5          0
+     ATC_Metaverse'p1 1      1          0
+     ATC_Metaverse'p2 1      1          0
+     ATC_Metaverse'p3 1      1          0
+     ATC_Metaverse'p5 1      2          0
+     ATC_Metaverse'receive 1 3          0
+     ATC_Metaverse'request 1 6          0
+     ATC_Metaverse'update 1  4          0
+     B3G_Network'received 1  3          0
+     Cloud_Server'c1 1       0          0
+     Metaverse_Engine'm1 1   3          0
+     Metaverse_Engine'm2 1   2          0
+     Metaverse_Engine'm3 1   0          0
+     Metaverse_Engine'm4 1   0          0
+     Metaverse_Engine'm5 1   1          0
+     Metaverse_Engine'm9 1   3          0
+     Virtual_Environment'v1 1
+                             2          0
+     Virtual_Environment'v2 1
+                             2          0
+     Virtual_Environment'v3 1
+                             2          0
+     Virtual_Environment'v4 1
+                             2          0
+
+  Best Upper Multi-set Bounds
+     ATC_Controller'a1 1 1`("ATC","DATA",0)
+     ATC_Metaverse'create 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     ATC_Metaverse'initiate 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     ATC_Metaverse'p1 1  1`("ATC","DATA",0)
+     ATC_Metaverse'p2 1  1`("ATC","DATA",0)
+     ATC_Metaverse'p3 1  1`("PW","SDATA",4)
+     ATC_Metaverse'p5 1  2`("VE","DATA",0)
+     ATC_Metaverse'receive 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     ATC_Metaverse'request 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     ATC_Metaverse'update 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     B3G_Network'received 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     Cloud_Server'c1 1   empty
+     Metaverse_Engine'm1 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)
+     Metaverse_Engine'm2 1
+                         2`("ME","DATA",0)
+     Metaverse_Engine'm3 1
+                         empty
+     Metaverse_Engine'm4 1
+                         empty
+     Metaverse_Engine'm5 1
+                         1`("ME","SDATA",4)
+     Metaverse_Engine'm9 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)
+     Virtual_Environment'v1 1
+                         2`("VE","DATA",0)
+     Virtual_Environment'v2 1
+                         2`("VE","DATA",0)
+     Virtual_Environment'v3 1
+                         2`("VE","DATA",0)
+     Virtual_Environment'v4 1
+                         2`("VE","DATA",0)
+
+  Best Lower Multi-set Bounds
+     ATC_Controller'a1 1 empty
+     ATC_Metaverse'create 1
+                         empty
+     ATC_Metaverse'initiate 1
+                         empty
+     ATC_Metaverse'p1 1  empty
+     ATC_Metaverse'p2 1  empty
+     ATC_Metaverse'p3 1  empty
+     ATC_Metaverse'p5 1  empty
+     ATC_Metaverse'receive 1
+                         empty
+     ATC_Metaverse'request 1
+                         empty
+     ATC_Metaverse'update 1
+                         empty
+     B3G_Network'received 1
+                         empty
+     Cloud_Server'c1 1   empty
+     Metaverse_Engine'm1 1
+                         empty
+     Metaverse_Engine'm2 1
+                         empty
+     Metaverse_Engine'm3 1
+                         empty
+     Metaverse_Engine'm4 1
+                         empty
+     Metaverse_Engine'm5 1
+                         empty
+     Metaverse_Engine'm9 1
+                         empty
+     Virtual_Environment'v1 1
+                         empty
+     Virtual_Environment'v2 1
+                         empty
+     Virtual_Environment'v3 1
+                         empty
+     Virtual_Environment'v4 1
+                         empty
+
+
+ Home Properties
+------------------------------------------------------------------------
+
+  Home Markings
+     [2220]
+
+
+ Liveness Properties
+------------------------------------------------------------------------
+
+  Dead Markings
+     [2220]
+
+  Dead Transition Instances
+     Cloud_Server'Cloud_Offloading 1
+     Cloud_Server'Process_Results 1
+     Metaverse_Engine'Caching 1
+     Metaverse_Engine'Execute_Intensive_Computations 1
+     Metaverse_Engine'Get_Recommendations 1
+     Metaverse_Engine'Get_Tutorials 1
+
+  Live Transition Instances
+     None
+
+
+ Fairness Properties
+------------------------------------------------------------------------
+     No infinite occurrence sequences.
