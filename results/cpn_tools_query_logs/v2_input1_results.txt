@@ -1,0 +1,12 @@
+File                         : C:/FoMAV_results/v2_input1_results.txt
+Input detected (k)           : [1]
+p3 = (PW,SDATA,4) unchanged  : true
+Nodes                        : 1087
+Arcs                         : 2993
+Dead markings                : [1087]
+Home markings                : [1087]
+P1 mutual exclusion          : true
+P1 violating states          : 0
+P2 precedence                : true
+P3 AG EF session closed      : true
+Undelivered packets (dead)   : [0]
