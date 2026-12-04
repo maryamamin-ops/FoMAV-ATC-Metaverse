@@ -1,0 +1,199 @@
+CPN Tools state space report for:
+models/ATC_v1_original.cpn
+Report generated: Sat Nov 28 17:37:36 2026
+
+
+ Statistics
+------------------------------------------------------------------------
+
+  State Space
+     Nodes:  2235
+     Arcs:   7571
+     Secs:   1
+     Status: Full
+
+  Scc Graph
+     Nodes:  2235
+     Arcs:   7571
+     Secs:   0
+
+
+ Boundedness Properties
+------------------------------------------------------------------------
+
+  Best Integer Bounds
+                             Upper      Lower
+     ATC_Controller'a1 1     1          0
+     ATC_Metaverse'getting_parameters 1
+                             6          0
+     ATC_Metaverse'immersifying_response 1
+                             6          0
+     ATC_Metaverse'initializing_connection 1
+                             5          0
+     ATC_Metaverse'p1 1      1          0
+     ATC_Metaverse'p2 1      1          0
+     ATC_Metaverse'p3 1      1          0
+     ATC_Metaverse'sending_commands 1
+                             4          0
+     ATC_Metaverse'sending_requests 1
+                             3          0
+     ATC_Metaverse'terminate_connection 1
+                             2          0
+     B5G_Network'getting_data 1
+                             3          0
+     Cloud_Server'making_predictions 1
+                             0          0
+     Metaverse_Engine'acquire_request 1
+                             0          0
+     Metaverse_Engine'getting_data 1
+                             1          0
+     Metaverse_Engine'getting_parameters 1
+                             2          0
+     Metaverse_Engine'loading_parameters 1
+                             0          0
+     Metaverse_Engine'preparing_input 1
+                             3          0
+     Metaverse_Engine'processing_request 1
+                             3          0
+     Virtual_Environment'initializing 1
+                             2          0
+     Virtual_Environment'preparing_response 1
+                             2          0
+     Virtual_Environment'processing_request 1
+                             2          0
+     Virtual_Environment'refreshing_view 1
+                             2          0
+
+  Best Upper Multi-set Bounds
+     ATC_Controller'a1 1 1`("ATC","DATA",0)
+     ATC_Metaverse'getting_parameters 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     ATC_Metaverse'immersifying_response 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     ATC_Metaverse'initializing_connection 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     ATC_Metaverse'p1 1  1`("ATC","DATA",0)
+     ATC_Metaverse'p2 1  1`("ATC","DATA",0)
+     ATC_Metaverse'p3 1  1`("PW","SDATA",4)
+     ATC_Metaverse'sending_commands 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     ATC_Metaverse'sending_requests 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     ATC_Metaverse'terminate_connection 1
+                         2`("VE","DATA",0)
+     B5G_Network'getting_data 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)++
+2`("VE","DATA",0)++
+1`("VE","SDATA",4)
+     Cloud_Server'making_predictions 1
+                         empty
+     Metaverse_Engine'acquire_request 1
+                         empty
+     Metaverse_Engine'getting_data 1
+                         1`("ME","SDATA",4)
+     Metaverse_Engine'getting_parameters 1
+                         2`("ME","DATA",0)
+     Metaverse_Engine'loading_parameters 1
+                         empty
+     Metaverse_Engine'preparing_input 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)
+     Metaverse_Engine'processing_request 1
+                         2`("ME","DATA",0)++
+1`("ME","SDATA",4)
+     Virtual_Environment'initializing 1
+                         2`("VE","DATA",0)
+     Virtual_Environment'preparing_response 1
+                         2`("VE","DATA",0)
+     Virtual_Environment'processing_request 1
+                         2`("VE","DATA",0)
+     Virtual_Environment'refreshing_view 1
+                         2`("VE","DATA",0)
+
+  Best Lower Multi-set Bounds
+     ATC_Controller'a1 1 empty
+     ATC_Metaverse'getting_parameters 1
+                         empty
+     ATC_Metaverse'immersifying_response 1
+                         empty
+     ATC_Metaverse'initializing_connection 1
+                         empty
+     ATC_Metaverse'p1 1  empty
+     ATC_Metaverse'p2 1  empty
+     ATC_Metaverse'p3 1  empty
+     ATC_Metaverse'sending_commands 1
+                         empty
+     ATC_Metaverse'sending_requests 1
+                         empty
+     ATC_Metaverse'terminate_connection 1
+                         empty
+     B5G_Network'getting_data 1
+                         empty
+     Cloud_Server'making_predictions 1
+                         empty
+     Metaverse_Engine'acquire_request 1
+                         empty
+     Metaverse_Engine'getting_data 1
+                         empty
+     Metaverse_Engine'getting_parameters 1
+                         empty
+     Metaverse_Engine'loading_parameters 1
+                         empty
+     Metaverse_Engine'preparing_input 1
+                         empty
+     Metaverse_Engine'processing_request 1
+                         empty
+     Virtual_Environment'initializing 1
+                         empty
+     Virtual_Environment'preparing_response 1
+                         empty
+     Virtual_Environment'processing_request 1
+                         empty
+     Virtual_Environment'refreshing_view 1
+                         empty
+
+
+ Home Properties
+------------------------------------------------------------------------
+
+  Home Markings
+     [2224]
+
+
+ Liveness Properties
+------------------------------------------------------------------------
+
+  Dead Markings
+     [2224]
+
+  Dead Transition Instances
+     Cloud_Server'Cloud_Offloading 1
+     Cloud_Server'Process_Results 1
+     Metaverse_Engine'Caching 1
+     Metaverse_Engine'Execute_Intensive_Computations 1
+     Metaverse_Engine'Get_Recommendations 1
+     Metaverse_Engine'Get_Tutorials 1
+
+  Live Transition Instances
+     None
+
+
+ Fairness Properties
+------------------------------------------------------------------------
+     No infinite occurrence sequences.

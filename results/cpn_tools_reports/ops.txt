@@ -1,0 +1,100 @@
+CPN Tools state space report for:
+models/ATC_Operations.cpn
+Report generated: Sat Nov 28 17:14:23 2026
+
+
+ Statistics
+------------------------------------------------------------------------
+
+  State Space
+     Nodes:  60
+     Arcs:   96
+     Secs:   0
+     Status: Full
+
+  Scc Graph
+     Nodes:  60
+     Arcs:   96
+     Secs:   0
+
+
+ Boundedness Properties
+------------------------------------------------------------------------
+
+  Best Integer Bounds
+                             Upper      Lower
+     ATC_Operations'Approaching 1
+                             2          0
+     ATC_Operations'Conflict_Alert 1
+                             2          0
+     ATC_Operations'Landed 1 2          0
+     ATC_Operations'On_Runway 1
+                             1          0
+     ATC_Operations'Ready_To_Land 1
+                             2          0
+     ATC_Operations'Runway_Free 1
+                             1          0
+
+  Best Upper Multi-set Bounds
+     ATC_Operations'Approaching 1
+                         1`("AC1","APP",2)++
+1`("AC2","APP",2)
+     ATC_Operations'Conflict_Alert 1
+                         1`("AC1","CONF",2)++
+1`("AC2","CONF",2)
+     ATC_Operations'Landed 1
+                         1`("AC1","ADV",2)++
+1`("AC1","RDY",2)++
+1`("AC2","ADV",2)++
+1`("AC2","RDY",2)
+     ATC_Operations'On_Runway 1
+                         1`("AC1","ADV",2)++
+1`("AC1","RDY",2)++
+1`("AC2","ADV",2)++
+1`("AC2","RDY",2)
+     ATC_Operations'Ready_To_Land 1
+                         1`("AC1","ADV",2)++
+1`("AC1","RDY",2)++
+1`("AC2","ADV",2)++
+1`("AC2","RDY",2)
+     ATC_Operations'Runway_Free 1
+                         1`()
+
+  Best Lower Multi-set Bounds
+     ATC_Operations'Approaching 1
+                         empty
+     ATC_Operations'Conflict_Alert 1
+                         empty
+     ATC_Operations'Landed 1
+                         empty
+     ATC_Operations'On_Runway 1
+                         empty
+     ATC_Operations'Ready_To_Land 1
+                         empty
+     ATC_Operations'Runway_Free 1
+                         empty
+
+
+ Home Properties
+------------------------------------------------------------------------
+
+  Home Markings
+     None
+
+
+ Liveness Properties
+------------------------------------------------------------------------
+
+  Dead Markings
+     [55,58,59,60]
+
+  Dead Transition Instances
+     None
+
+  Live Transition Instances
+     None
+
+
+ Fairness Properties
+------------------------------------------------------------------------
+     No infinite occurrence sequences.
